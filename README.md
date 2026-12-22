@@ -130,6 +130,15 @@ Future improvements may include hyperparameter tuning, exploring neural networks
 ## 🤝 Contributing  
 Contributions are welcome! Feel free to open issues or submit pull requests.  
 
+## 👥 Team
+
+This was a team project by:
+
+- Youssef Elsafty ([@youssef-elsafty](https://github.com/youssef-elsafty))
+- Abdelrahman Sami ([@abdelrahman-abozarifa04](https://github.com/abdelrahman-abozarifa04))
+- Ahmed Elshafei
+- Abdelrahman Ahmed ([@Abdelrahman5ames](https://github.com/Abdelrahman5ames))
+
 ## 📧 Contact  
 **Abdelrahman Abozarifa**  
 - GitHub: [@abdelrahman-abozarifa04](https://github.com/abdelrahman-abozarifa04)  
