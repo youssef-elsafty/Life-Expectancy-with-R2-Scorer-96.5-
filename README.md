@@ -127,6 +127,17 @@ The project successfully predicted life expectancy using various models, includi
 ### **Future Work:**  
 Future improvements may include hyperparameter tuning, exploring neural networks, and incorporating additional socio-economic data to further enhance predictive accuracy.
 
+## ▶️ How to run
+
+```bash
+git clone https://github.com/youssef-elsafty/Life-Expectancy-with-R2-Scorer-96.5-.git
+cd Life-Expectancy-with-R2-Scorer-96.5-
+pip install -r requirements.txt
+jupyter notebook "Life_expectancy_who (3).ipynb"
+```
+
+Download the dataset from the Kaggle link above and set the CSV path in the notebook. The 96.5 in the repository name is the rounded cross-validation R² of the best model.
+
 ## 🤝 Contributing  
 Contributions are welcome! Feel free to open issues or submit pull requests.  
 
